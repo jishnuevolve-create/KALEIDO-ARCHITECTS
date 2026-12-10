@@ -1,5 +1,6 @@
 import { ArrowLeft } from 'lucide-react';
 import { site } from '../data/site';
+import { url } from '../lib/base';
 
 // NOTE: starter wording — have it reviewed for the studio before launch.
 const pages = {
@@ -33,7 +34,7 @@ export default function LegalPage({ path }) {
   const page = pages[path.replace(/\/$/, '')];
   return (
     <main className="container-x max-w-3xl pb-24 pt-36">
-      <a href="/" className="inline-flex items-center gap-2 text-sm text-stone hover:text-ink">
+      <a href={url()} className="inline-flex items-center gap-2 text-sm text-stone hover:text-ink">
         <ArrowLeft className="size-4" aria-hidden="true" /> Back to home
       </a>
       <h1 className="mt-8 text-[clamp(2.4rem,5vw,3.6rem)] font-light">{page.title}</h1>

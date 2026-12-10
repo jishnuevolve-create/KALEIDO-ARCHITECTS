@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, Loader2, Mail, MapPin, Phone, AlertCircle } f
 import { site } from '../data/site';
 import { WhatsAppIcon, whatsappUrl } from './WhatsApp';
 import { getLenis, scrollToTarget } from '../motion/engine';
+import { url } from '../lib/base';
 
 const projectTypes = ['Residential', 'Commercial', 'Office', 'Architecture', 'Other'];
 const budgets = ['Under ₹25 lakh', '₹25 – 50 lakh', '₹50 lakh – 1 crore', '₹1 – 2 crore', 'Above ₹2 crore', 'Not sure yet'];
@@ -261,7 +262,7 @@ export default function Enquiry() {
                 <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                   <p id="form-note" className="max-w-xs text-xs leading-relaxed text-stone">
                     Fields marked <span className="text-clay">*</span> are required. We use your details only to respond to this
-                    enquiry. See our <a href="/privacy-policy" className="underline underline-offset-2">privacy policy</a>.
+                    enquiry. See our <a href={url('privacy-policy')} className="underline underline-offset-2">privacy policy</a>.
                   </p>
                   <button type="submit" className="btn btn-dark w-full shrink-0 sm:w-auto" disabled={status === 'sending'} aria-busy={status === 'sending'}>
                     {status === 'sending' ? (

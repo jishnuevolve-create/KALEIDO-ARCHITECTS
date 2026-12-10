@@ -47,6 +47,8 @@ function devEnquiryEndpoint() {
 }
 
 export default defineConfig({
+  // '/' for the real domain; set BASE_PATH=/KALEIDO-ARCHITECTS/ for GitHub Pages.
+  base: process.env.BASE_PATH || '/',
   plugins: [react(), tailwindcss(), devEnquiryEndpoint()],
   build: {
     target: 'es2020',

@@ -28,7 +28,7 @@ export const site = {
   },
   // Production: leave as is when hosting public/api/enquiry.php on PHP hosting.
   // Or set VITE_ENQUIRY_ENDPOINT in .env to a form service URL (Formspree, Web3Forms...).
-  enquiryEndpoint: import.meta.env.VITE_ENQUIRY_ENDPOINT || '/api/enquiry.php',
+  enquiryEndpoint: import.meta.env.VITE_ENQUIRY_ENDPOINT || `${import.meta.env.BASE_URL}api/enquiry.php`,
 };
 
 export const nav = [

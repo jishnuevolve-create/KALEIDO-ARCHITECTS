@@ -2,9 +2,10 @@ import { Mail, MapPin, Phone } from 'lucide-react';
 import Logo from './Logo';
 import SocialIcons from './SocialIcons';
 import { nav, services, site } from '../data/site';
+import { url } from '../lib/base';
 
 export default function Footer({ home = true }) {
-  const href = (h) => (home ? h : `/${h}`);
+  const href = (h) => (home ? h : url(h));
   return (
     <footer className="bg-ink pt-20 text-paper">
       <div className="container-x">
@@ -74,8 +75,8 @@ export default function Footer({ home = true }) {
         <div className="flex flex-col gap-4 pb-24 pt-8 text-xs text-paper/45 sm:flex-row sm:pb-8 sm:pr-20 sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Kaleido Architects. All rights reserved.</p>
           <ul className="flex gap-6">
-            <li><a href="/privacy-policy" className="hover:text-paper">Privacy Policy</a></li>
-            <li><a href="/terms" className="hover:text-paper">Terms &amp; Conditions</a></li>
+            <li><a href={url('privacy-policy')} className="hover:text-paper">Privacy Policy</a></li>
+            <li><a href={url('terms')} className="hover:text-paper">Terms &amp; Conditions</a></li>
           </ul>
         </div>
       </div>

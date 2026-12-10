@@ -1,3 +1,5 @@
+import { url } from '../lib/base';
+
 /**
  * Horizontal lockup of the Kaleido logo: the dotted hexagon mark beside the
  * spaced "KΛLEIDO / architects" wordmark, with the green Λ from the original logo.
@@ -6,7 +8,7 @@ export default function Logo({ light = false, className = '' }) {
   return (
     <span className={`inline-flex items-center gap-3 ${className}`}>
       <img
-        src={light ? '/logo-mark-white.png' : '/logo-mark.png'}
+        src={url(light ? 'logo-mark-white.png' : 'logo-mark.png')}
         alt=""
         width="40"
         height="42"

@@ -3,6 +3,7 @@ import { Menu, X, ArrowUpRight, Phone } from 'lucide-react';
 import Logo from './Logo';
 import { nav, site } from '../data/site';
 import { lockScroll, scrollToTarget } from '../motion/engine';
+import { url } from '../lib/base';
 
 export default function Header({ home = true }) {
   const [scrolled, setScrolled] = useState(false);
@@ -35,7 +36,7 @@ export default function Header({ home = true }) {
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
-  const href = (h) => (home ? h : `/${h}`);
+  const href = (h) => (home ? h : url(h));
 
   return (
     <>

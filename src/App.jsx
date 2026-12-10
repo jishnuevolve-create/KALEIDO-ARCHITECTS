@@ -16,9 +16,10 @@ import Cursor from './components/Cursor';
 import { initScrollEffects, initSmoothScroll } from './motion/engine';
 import LegalPage, { isLegalPath } from './components/LegalPage';
 import { useReveal } from './hooks/useReveal';
+import { routePath } from './lib/base';
 
 export default function App() {
-  const path = window.location.pathname;
+  const path = routePath();
   const legal = isLegalPath(path);
   useReveal();
 
