@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.env.local
+.dev-enquiries.jsonl
+public/api/data/*.csv
+public/api/data/*.json

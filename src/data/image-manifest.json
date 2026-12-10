@@ -1,0 +1,472 @@
+{
+  "3": {
+    "widths": [
+      640,
+      720
+    ],
+    "ratio": 0.75
+  },
+  "1-4": {
+    "widths": [
+      640,
+      720
+    ],
+    "ratio": 0.75
+  },
+  "monudheen-1": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5023
+  },
+  "monudheen-2": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "monudheen-3": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "munnas-1": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "munnas-2": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "munnas-3": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5584
+  },
+  "munnas-4": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "munnas-5": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "munnas-6": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "munnas-7": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "p4-1": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "p4-2": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "p4-3": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "p4-4": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "p4-5": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "proj1-1": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.5004
+  },
+  "proj1-2": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 0.6667
+  },
+  "proj1-4": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 0.7236
+  },
+  "proj1-5": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.4948
+  },
+  "proj1-6": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "proj2-1": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.5004
+  },
+  "proj2-10": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.5004
+  },
+  "proj2-4": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 0.6667
+  },
+  "proj2-6": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.5004
+  },
+  "proj2-7": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.5004
+  },
+  "proj2-8": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.5004
+  },
+  "proj2-9": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.8939
+  },
+  "rafeek-1": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.4977
+  },
+  "rafeek-10": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "rafeek-3": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "rafeek-4": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "rafeek-5": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "rafeek-6": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "rafeek-7": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "rajesh-1": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "rajesh-3": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "rajesh-4": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "rajesh-5": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "rajesh-6": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.608
+  },
+  "rajesh-7": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "rajesh-8": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "sakeer-1": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "sakeer-2": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.4612
+  },
+  "sakeer-3": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "sakeer-4": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "sakeer-5": {
+    "widths": [
+      640,
+      688
+    ],
+    "ratio": 0.7167
+  },
+  "sakeer-6": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.4523
+  },
+  "ubaidulla-1": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5385
+  },
+  "ubaidulla-2": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "ubaidulla-3": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "ubaidulla-4": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.435
+  },
+  "ubaidulla-5": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "ubaidulla-6": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "us-1": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "us-2": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.7778
+  },
+  "us-3": {
+    "widths": [
+      540
+    ],
+    "ratio": 0.5625
+  },
+  "us-4": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.1955
+  },
+  "us-5": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.8935
+  },
+  "us-6": {
+    "widths": [
+      540
+    ],
+    "ratio": 0.5625
+  },
+  "us-7": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.7778
+  },
+  "us-8": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.7778
+  },
+  "vinod-1": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "vinod-2": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "vinod-3": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "vinod-4": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  },
+  "vinod-5": {
+    "widths": [
+      640,
+      960
+    ],
+    "ratio": 1.5
+  },
+  "vinod-6": {
+    "widths": [
+      640
+    ],
+    "ratio": 0.6667
+  }
+}

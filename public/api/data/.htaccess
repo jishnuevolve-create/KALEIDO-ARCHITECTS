@@ -1,0 +1,5 @@
+# Enquiry records are private: never serve this folder.
+Require all denied
+<IfModule !mod_authz_core.c>
+  Deny from all
+</IfModule>
